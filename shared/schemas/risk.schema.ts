@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { CreateOrderInputSchema, OrderSideSchema, OrderTypeSchema } from './order.schema';
+import { CreateOrderInputSchema, OrderSideSchema, OrderTypeSchema } from './order.schema.js';
 
 /**
  * Standardized Risk Rejection Reason Codes
