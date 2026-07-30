@@ -1,0 +1,58 @@
+{
+  "account": {
+    "accountId": "ACC-1001",
+    "totalBalance": 100000,
+    "usedMargin": 53000,
+    "availableBalance": 47000,
+    "maxLeverageLimit": 20
+  },
+  "orders": [
+    {
+      "id": "5383a0c5-40fb-47d1-88e4-02146efd9150",
+      "accountId": "ACC-1001",
+      "symbol": "BTC-USD",
+      "side": "BUY",
+      "type": "MARKET",
+      "quantity": 0.5,
+      "leverage": 10,
+      "status": "ACCEPTED",
+      "notionalValue": 30000,
+      "requiredMargin": 3000,
+      "createdAt": "2026-07-30T17:55:18.150Z",
+      "updatedAt": "2026-07-30T17:55:18.150Z"
+    },
+    {
+      "id": "fa5805f6-2b9b-4f4b-b29f-b3273e309480",
+      "accountId": "ACC-1001",
+      "symbol": "BTC-USD",
+      "side": "BUY",
+      "type": "LIMIT",
+      "quantity": 0.2,
+      "price": 50000,
+      "leverage": 5,
+      "status": "ACCEPTED",
+      "notionalValue": 10000,
+      "requiredMargin": 2000,
+      "createdAt": "2026-07-30T17:55:18.155Z",
+      "updatedAt": "2026-07-30T17:55:18.155Z"
+    },
+    {
+      "id": "47e20759-f1b8-4fc6-8d50-bd5dcd3aab24",
+      "accountId": "ACC-1001",
+      "symbol": "BTC-USD",
+      "side": "BUY",
+      "type": "MARKET",
+      "quantity": 0.8,
+      "leverage": 1,
+      "status": "ACCEPTED",
+      "notionalValue": 48000,
+      "requiredMargin": 48000,
+      "createdAt": "2026-07-30T17:55:18.160Z",
+      "updatedAt": "2026-07-30T17:55:18.160Z"
+    }
+  ],
+  "riskLimits": {
+    "maxOrderNotional": 50000,
+    "maxLeverage": 20
+  }
+}

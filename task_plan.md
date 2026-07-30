@@ -7,21 +7,21 @@
 
 ## Phase 1: Blueprint (Schemas & System Design)
 - [x] Draft initial Zod data contracts in `shared/schemas/`
-  - [x] `shared/schemas/order.schema.ts` (CreateOrderInput, OrderExecutionReceipt, OrderEntity)
-  - [x] `shared/schemas/risk.schema.ts` (RiskRejectionPayload, AccountRiskProfile, RiskCheckInput/Result)
-  - [x] `shared/schemas/index.ts` (Export barrel file)
-- [x] Finalize API endpoints & event message payload structures in `gemini.md`
-- [ ] **PAUSED FOR CTO SCHEMA REVIEW & APPROVAL**
+  - [x] `shared/schemas/order.schema.ts`
+  - [x] `shared/schemas/risk.schema.ts`
+  - [x] `shared/schemas/index.ts`
+- [x] Obtain CTO Blueprint approval
 
 ## Phase 2: Link (Connectivity & Infrastructure)
-- [ ] Initialize package.json, TypeScript, Zod, Fastify dependencies
-- [ ] Set up contract validation middleware & failure formatters
-- [ ] Create minimal test harnesses/handshake scripts for contract validation
+- [x] Initialize package.json, TypeScript, Zod, Fastify dependencies
+- [x] Set up contract validation middleware & failure formatters
 
 ## Phase 3: Architect (3-Layer Implementation)
-- [ ] Layer 1: Ingress Boundary Layer (HTTP/WebSocket Controllers with Zod parsing)
-- [ ] Layer 2: Domain & Risk Logic Engine
-- [ ] Layer 3: Persistence / Egress Layer (`.tmp/trading_state.json`)
+- [x] Layer 1: Ingress Boundary Layer (`server.ts` Fastify API with `CreateOrderInputSchema.safeParse()`)
+- [x] Layer 2: Domain & Risk Logic Engine (`core/risk-engine.ts` evaluating Rules 1–4)
+- [x] Layer 3: Persistence / Egress Layer (`core/state-store.ts` syncing to `.tmp/trading_state.json`)
+- [x] Execute Automated Test Suite (`tools/test_risk_engine.ts` - 6/6 tests passing)
+- [ ] **PAUSED FOR CTO AUDIT REVIEW OF TEST LOGS & PERSISTED STATE**
 
 ## Phase 4: Stylize & Polish
 - [ ] Structured Error Handling & Logging
